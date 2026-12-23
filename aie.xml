@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
 <title>AIE视频日报</title>
-<link>https://loveely7.github.io/fable-feed/aie.html</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html</link>
 <description>AI Engineer 演讲每日视频摘要</description>
 <language>zh-CN</language>
-<atom:link href="https://loveely7.github.io/fable-feed/aie.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 16:12:50 +0800</lastBuildDate>
+<atom:link href="https://loveely7.github.io/hermes-feeds/aie.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Wed, 23 Dec 2026 16:27:46 +0800</lastBuildDate>
 <item>
 <title>AIE视频日报｜2026-12-23</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-23-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-23-aie</link>
 <guid isPermaLink="false">aie-2026-12-23</guid>
 <pubDate>Wed, 23 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日新增内容为补录 1 条：RSS 里 2026-12-16 一批共有 3 场演讲，前次日报只覆盖了其中 2 场，本期补上漏掉的 Gitar 演示。&lt;/p&gt;
@@ -37,7 +37,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-22</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-22-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-22-aie</link>
 <guid isPermaLink="false">aie-2026-12-22</guid>
 <pubDate>Tue, 22 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日新增 1 条。这是连续第 6 天没有新增后，第一次出现新内容：Exa 的 Jakub Hojsan 带来一场 1 小时工作坊，讲解如何把开源组件和托管 API 拼成一个能接收消息、查询网页并主动发送提醒的个人智能体。&lt;/p&gt;
@@ -65,7 +65,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-21</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-21-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-21-aie</link>
 <guid isPermaLink="false">aie-2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -77,7 +77,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-20</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-20-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-20-aie</link>
 <guid isPermaLink="false">aie-2026-12-20</guid>
 <pubDate>Sun, 20 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -89,7 +89,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-19</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-19-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-19-aie</link>
 <guid isPermaLink="false">aie-2026-12-19</guid>
 <pubDate>Sat, 19 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -103,7 +103,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-18</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-18-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-18-aie</link>
 <guid isPermaLink="false">aie-2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 RSS 新增 1 条：12-16 的 Kiro Crew 实战 workshop；另外发现 1 条 12-15 的演讲上一期漏掉了（已核对历史投递记录），因此本期补上。这两条都围绕同一个主题：&lt;strong&gt;不要让 agent 自动写 PR 描述，也不要把所有工作都放进聊天窗口来做&lt;/strong&gt;。一条讲如何把 agent 工作流做成带看板的 App，另一条讲 PR 描述为何经常编造测试结论，以及如何用实际记录下来的证据纠正。&lt;/p&gt;
@@ -139,7 +139,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-17</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-17-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-17-aie</link>
 <guid isPermaLink="false">aie-2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;此前 RSS 的最新条目只到 12-10，今天一次性更新了 &lt;strong&gt;12-11 至 12-15 共 9 条&lt;/strong&gt;新增演讲，连续多日的空窗期结束。主题高度集中在“软件工厂”进入运维阶段：如何管住并发、如何分级放权、如何用验证闭环替代逐行的人工审阅。&lt;/p&gt;
@@ -229,7 +229,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-16</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-16-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-16-aie</link>
 <guid isPermaLink="false">aie-2026-12-16</guid>
 <pubDate>Wed, 16 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -243,7 +243,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-15</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-15-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-15-aie</link>
 <guid isPermaLink="false">aie-2026-12-15</guid>
 <pubDate>Tue, 15 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -257,7 +257,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-14</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-14-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-14-aie</link>
 <guid isPermaLink="false">aie-2026-12-14</guid>
 <pubDate>Mon, 14 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -271,7 +271,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-13</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-13-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-13-aie</link>
 <guid isPermaLink="false">aie-2026-12-13</guid>
 <pubDate>Sun, 13 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
@@ -285,7 +285,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-12</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-12-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-12-aie</link>
 <guid isPermaLink="false">aie-2026-12-12</guid>
 <pubDate>Sat, 12 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期新增 &lt;strong&gt;3 条&lt;/strong&gt;：12-10 的两场（Sonar 的安全软件工厂、Exa 的 agent 搜索），外加&lt;strong&gt;补报 AFK Engineering Part 2&lt;/strong&gt;——上期我判断 Part 2 未被 AIE 收录，这次它已经上线（页面发布日期仍是 12-09），按日期放在最后。三场讲的其实是同一个问题的三种解法：&lt;strong&gt;模型之外那一层该放什么&lt;/strong&gt;。&lt;/p&gt;
@@ -339,7 +339,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-11</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-11-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-11-aie</link>
 <guid isPermaLink="false">aie-2026-12-11</guid>
 <pubDate>Fri, 11 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 12-09 新增 &lt;strong&gt;2 条&lt;/strong&gt;，都出自 Google DeepMind 的「AFK Engineering」系列；另&lt;strong&gt;补报 1 条 12-08 的遗漏条目&lt;/strong&gt;（Vercel 的 eve 工作坊），按日期放在最后。三场讲的其实是同一件事的不同侧面：&lt;strong&gt;agent 从个人玩具变成别人也在用的东西之后，缺的是什么&lt;/strong&gt;。&lt;/p&gt;
@@ -393,7 +393,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-10</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-10-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-10-aie</link>
 <guid isPermaLink="false">aie-2026-12-10</guid>
 <pubDate>Thu, 10 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期新增 &lt;strong&gt;2 条&lt;/strong&gt;，都是 12-08 发布：Sydney 大会的 &lt;strong&gt;Day 2 主题演讲合集&lt;/strong&gt;，外加 Databricks 的一场单场演讲。和 12-07 那期（Day 1）正好接上，但主题换了方向：Day 1 在讲&lt;strong&gt;先找约束、再删结构&lt;/strong&gt;，Day 2 讲的是&lt;strong&gt;开放&lt;/strong&gt;——不是意识形态上的开放，而是成本、可迁移性和治理上的工程选择。两场之间还能看出另一条相连的线索：&lt;strong&gt;生产变便宜了，检验却变贵了&lt;/strong&gt;。&lt;/p&gt;
@@ -435,7 +435,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-09</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-09-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-09-aie</link>
 <guid isPermaLink="false">aie-2026-12-09</guid>
 <pubDate>Wed, 09 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期新增 &lt;strong&gt;3 条&lt;/strong&gt;，都是 12-07 发布：一场 Sydney 大会的 Day 1 主题演讲&lt;strong&gt;合集&lt;/strong&gt;，外加两场单场演讲。三场之间有一条隐线：&lt;strong&gt;先承认约束，再动手删东西&lt;/strong&gt;。swyx 说要先判断自己卡在智能、上下文、效率还是吞吐；Schmid 直接把 harness 删掉 90%，只留 Bash；Poehnelt 则相反，用规则和临时 skill 把 agent 逼到唯一允许的写法上。前两位在减，第三位在加，但都指向同一件事：&lt;strong&gt;分数不是全部，成本和过程才是&lt;/strong&gt;。&lt;/p&gt;
@@ -487,7 +487,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-08</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-08-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-08-aie</link>
 <guid isPermaLink="false">aie-2026-12-08</guid>
 <pubDate>Tue, 08 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，都是 12-06 发布。昨天的两场讲到“改装 harness 的代价”和“人还剩下判断力”，今天这两场可以看作它的工程实现：一场主张&lt;strong&gt;在优化之前先选对模型&lt;/strong&gt;，另一场主张&lt;strong&gt;给 agent 的权限加上一道由人签名的上限&lt;/strong&gt;。一场讲“选择”，一场讲“约束”。&lt;/p&gt;
@@ -525,7 +525,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-07</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-07-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-07-aie</link>
 <guid isPermaLink="false">aie-2026-12-07</guid>
 <pubDate>Mon, 07 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，都是 12-05 发布。跟前几天那批“review 怎么改”不同，这两场一个回到 agent 的&lt;strong&gt;形状&lt;/strong&gt;（context、工具、沙箱、编排这八种做法各自带来什么新故障），一个往上退一步问&lt;strong&gt;人还剩下什么&lt;/strong&gt;（判断力）。放在一起看是个闭环：昨天讨论的是 harness 搭好后如何审产出，今天一场拆 harness 本身的结构代价，一场说产品和人该往哪退。&lt;/p&gt;
@@ -563,7 +563,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-06</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-06-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-06-aie</link>
 <guid isPermaLink="false">aie-2026-12-06</guid>
 <pubDate>Sun, 06 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;3 条&lt;/strong&gt;，全部是 12-04 发布，主题意外地撞在一起：&lt;strong&gt;都在讲 review&lt;/strong&gt;。昨天 Kumar 讲怎么把 harness 搭起来，今天这三场接着回答 harness 搭好之后暴露出来的问题——当 agent 一周能产出 400 个 PR，人的注意力该花在哪。三个人的答案结构几乎一样：&lt;strong&gt;别让人读 diff，让人读意图、证据和风险&lt;/strong&gt;。&lt;/p&gt;
@@ -609,7 +609,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-05</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-05-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-05-aie</link>
 <guid isPermaLink="false">aie-2026-12-05</guid>
 <pubDate>Sat, 05 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，都是 12-03 的演讲。昨天三场讲的还是“把模型缩小到判断点”，今天这两场从两个方向补上了同一块内容——&lt;strong&gt;模型之外的东西才是工程主体&lt;/strong&gt;。Kumar 用一小时从十行循环现场搭出一个 harness，结论是模型只负责生成语言，其余全靠 harness；Serrino 换了个角度：等推理真的快十倍，瓶颈会自动从模型转移到工具调用和请求链路上。一个讲“怎么把壳搭起来”，一个讲“壳会在什么时候变成主角”。&lt;/p&gt;
@@ -645,7 +645,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-04</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-04-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-04-aie</link>
 <guid isPermaLink="false">aie-2026-12-04</guid>
 <pubDate>Fri, 04 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;3 条&lt;/strong&gt;（12-02 两条、12-03 一条）。前一天的两条讲&quot;谁来定义什么算对&quot;，今天这三条把这句话落到了工程实体上：Joe Zein 把它落成 Postgres 里的记录和溯源，Kent Dodds 落成 ADR 与 21 行的 AGENTS.md，UiPath 落成流程里的确定性步骤。三位讲者有一个共同的降级动作——&lt;strong&gt;别让通用 LLM 干所有事&lt;/strong&gt;：Dodds 把可重复的 shipping 搬进脚本，UiPath 把聚焦判断交给便宜的 Jev，都把模型退回它真正擅长的那一小块。&lt;/p&gt;
@@ -691,7 +691,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-03</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-03-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-03-aie</link>
 <guid isPermaLink="false">aie-2026-12-03</guid>
 <pubDate>Thu, 03 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，都是 12-01 发布。一条来自 Monaco，讲垂直行业的销售 agent（AI Engineer CODE 2026）；一条来自 Fivetran，讲数据团队的新职责。接着前两天的线索看，这次说的不是&quot;agent 会不会出错&quot;，而是&lt;strong&gt;出错之后，谁有资格定义什么算对&lt;/strong&gt;——Monaco 的答案是&quot;懂业务的人&quot;，Fivetran 的答案是&quot;数据团队 + 代码里的定义&quot;。&lt;/p&gt;
@@ -727,7 +727,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-02</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-02-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-02-aie</link>
 <guid isPermaLink="false">aie-2026-12-02</guid>
 <pubDate>Wed, 02 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，都发布于 11-30，而且都来自大厂一线：&lt;strong&gt;Netflix 讲企业内 1 万人的 agent 平台，LangChain 讲主动型 agent 怎么用注意力预算&lt;/strong&gt;。接着昨天那两条继续看，形状很有意思——昨天 Coyle 给的是&quot;在模型外面加检查&quot;，今天这两条讲的是&lt;strong&gt;检查加上去之后，新的麻烦在哪&lt;/strong&gt;：连接器越多，可选的错误答案越多；agent 越主动，越容易把人淹没。&lt;/p&gt;
@@ -765,7 +765,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-12-01</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-12-01-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-01-aie</link>
 <guid isPermaLink="false">aie-2026-12-01</guid>
 <pubDate>Tue, 01 Dec 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，同为 11-29 发布。昨天两条讲的是 Jev 被放进输入框和判官席，今天这两条正好一内一外：&lt;strong&gt;一条讲怎么在模型外面加约束，一条讲怎么在人身上加约束&lt;/strong&gt;——前者是本体论给 agent 画边界，后者是作者自己已经越过了边界。&lt;/p&gt;
@@ -805,7 +805,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-30</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-30-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-30-aie</link>
 <guid isPermaLink="false">aie-2026-11-30</guid>
 <pubDate>Mon, 30 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;，同为 11-28 发布，而且两条都在讲 TypeSafe 的 Jev——但位置换了：昨天是&quot;该不该用决策模型替代功能里的 LLM 调用&quot;，今天这两条把它推到两端，&lt;strong&gt;一端是用户还在打字的输入框，一端是决定别人干得对不对的判官席&lt;/strong&gt;。&lt;/p&gt;
@@ -843,7 +843,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-29</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-29-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-29-aie</link>
 <guid isPermaLink="false">aie-2026-11-29</guid>
 <pubDate>Sun, 29 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本次新增 &lt;strong&gt;2 条&lt;/strong&gt;（11-27 发布），另补 &lt;strong&gt;1 条&lt;/strong&gt; 此前漏掉的 11-25 演讲。三天前那批提示的“工厂怎么建”在这里换了方向：两篇 11-27 的 talk 都在讲&lt;strong&gt;把“有界决策”从通用大模型里拆出来&lt;/strong&gt;，一条从产品侧（Glean）、一条从基础设施侧（Cloudflare），而两条都指向同一个东西——TypeSafe 的 Jev。&lt;/p&gt;
@@ -895,7 +895,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-28</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-28-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-28-aie</link>
 <guid isPermaLink="false">aie-2026-11-28</guid>
 <pubDate>Sat, 28 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期共 &lt;strong&gt;2 条新增&lt;/strong&gt;，均发布于 &lt;strong&gt;11-26&lt;/strong&gt;（截至北京时间 12:30，RSS 最新发布日期为 11-26）。昨天日报已覆盖到 11-25 的 Quinn Slack，本期发布的两条视频来自 Jason Liu 和 Justin McCarthy。&lt;/p&gt;
@@ -933,7 +933,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-27</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-27-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-27-aie</link>
 <guid isPermaLink="false">aie-2026-11-27</guid>
 <pubDate>Fri, 27 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 &lt;strong&gt;1 条新增&lt;/strong&gt;（截至北京时间 12:30，RSS 最新发布日期 11-25）。昨天日报已覆盖 11-24 的两场，今天补上 11-25 的 Quinn Slack。&lt;/p&gt;
@@ -959,7 +959,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-26</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-26-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-26-aie</link>
 <guid isPermaLink="false">aie-2026-11-26</guid>
 <pubDate>Thu, 26 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 2 条新增（截至北京时间 12:30，RSS 最新发布日期 11-24）。&lt;/p&gt;
@@ -995,7 +995,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-25</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-25-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-25-aie</link>
 <guid isPermaLink="false">aie-2026-11-25</guid>
 <pubDate>Wed, 25 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 1 条新增（截至北京时间 12:30，RSS 最新发布日期 11-23）。&lt;/p&gt;
@@ -1021,7 +1021,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-24</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-24-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-24-aie</link>
 <guid isPermaLink="false">aie-2026-11-24</guid>
 <pubDate>Tue, 24 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;本期 2 条新增（截至北京时间 12:30，RSS 中最新发布日期为 11-22）。&lt;/p&gt;
@@ -1053,7 +1053,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-22</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-22-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-22-aie</link>
 <guid isPermaLink="false">aie-2026-11-22</guid>
 <pubDate>Sun, 22 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;RSS 昨晚又补齐了 11-19、11-20 两条发布日期，所以今天一次性补上 &lt;strong&gt;4 条&lt;/strong&gt;新演讲（前一天日报里 RSS 还只到 11-18，这次是新增而非重发）。四条都围绕同一个问题：&lt;strong&gt;agent 已经不是模型问题，而是系统与工程问题了。&lt;/strong&gt;&lt;/p&gt;
@@ -1091,7 +1091,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-21</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-21-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-21-aie</link>
 <guid isPermaLink="false">aie-2026-11-21</guid>
 <pubDate>Sat, 21 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;今日无新视频摘要。&lt;/strong&gt;&lt;/p&gt;
@@ -1103,7 +1103,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-20</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-20-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-20-aie</link>
 <guid isPermaLink="false">aie-2026-11-20</guid>
 <pubDate>Fri, 20 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;Agent 提效不只是生成代码更快，而是开发流程要跟着改。&lt;/strong&gt; Cognition 将小团队、可丢弃测试环境、自动验证与持续维护串起来，让人负责产品判断和异常升级。&lt;br/&gt;- &lt;strong&gt;测试通过，不等于任务完成。&lt;/strong&gt; Google DeepMind 的后训练思路是同时评价正确性、代码质量、改动范围和验证行为，防止模型靠绕过检查器或伪造证据拿分。&lt;br/&gt;- &lt;strong&gt;长期自主工作的两端：目标可衡量，完成声明可核验。&lt;/strong&gt; 前者让 agent 不必等待逐条派活；后者让“已完成”真正对应它做过的事。&lt;/p&gt;
@@ -1139,7 +1139,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-19</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-19-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-19-aie</link>
 <guid isPermaLink="false">aie-2026-11-19</guid>
 <pubDate>Thu, 19 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;Agent 的价值从“一次生成”转向持续试验。&lt;/strong&gt; Simon Willison 用声音定位、游戏反复试玩说明：明确目标、接好工具、提供反馈，比只写一个好 prompt 更重要。&lt;br/&gt;- &lt;strong&gt;上下文正在从代码仓库扩展到整个工作环境。&lt;/strong&gt; OpenAI 介绍的 Codex 工作流将文档、聊天、应用界面和远程环境接入同一套 agent 执行框架，减少人反复搬运信息。&lt;br/&gt;- &lt;strong&gt;更强模型不等于每次都要最高推理档。&lt;/strong&gt; UI 快速迭代需要短反馈周期；长任务需要可复用环境与合理拆分。推理速度也无法消除编译、构建和测试的等待。&lt;/p&gt;
@@ -1173,7 +1173,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-18</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-18-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-18-aie</link>
 <guid isPermaLink="false">aie-2026-11-18</guid>
 <pubDate>Wed, 18 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;AI 写软件更便宜，不等于软件能可靠地自动工作。&lt;/strong&gt; Diogo Almeida 主张把目标从“帮助人回答问题”转向可验证、窄领域的可靠执行，并显式管理状态和记忆。&lt;br/&gt;- &lt;strong&gt;开源应用可以同时面向人和 agent。&lt;/strong&gt; ArtCraft 用原生界面保留用户习惯，用 MCP、CLI 开放自动化能力；讲者也承认，快速做出近似产品与实现完整功能仍有距离。&lt;/p&gt;
@@ -1209,7 +1209,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-16</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-16-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-16-aie</link>
 <guid isPermaLink="false">aie-2026-11-16</guid>
 <pubDate>Mon, 16 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;少写规则，多让代码强制执行规则。&lt;/strong&gt; Lauren Tan 分享 Grok Bot 团队如何通过架构、lint、类型和运行时验证约束 coding agents，而不是不断追加提示词。&lt;br/&gt;- &lt;strong&gt;能完成任务，不等于能收拾失败现场。&lt;/strong&gt; UndoBench / EvoUndo 强调：超时不代表操作未提交，恢复能力需要单独测试，不能用 Git 回滚替代。&lt;/p&gt;
@@ -1245,7 +1245,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-15</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-15-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-15-aie</link>
 <guid isPermaLink="false">aie-2026-11-15</guid>
 <pubDate>Sun, 15 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。RSS 最新发布日期仍为 &lt;strong&gt;11 月 12 日&lt;/strong&gt;；当前 50 条均已在历次日报覆盖，本期不重复推送。&lt;/p&gt;</description>
@@ -1253,7 +1253,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-14</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-14-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-14-aie</link>
 <guid isPermaLink="false">aie-2026-11-14</guid>
 <pubDate>Sat, 14 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;Agent 写测试，也要防止它“改题过关”。&lt;/strong&gt; Duolingo 用文件范围限制、CI 修复上限与人工审批约束测试生成，报告整体 iOS 单测覆盖率从 11% 提升到 24%。&lt;br/&gt;- &lt;strong&gt;可靠性来自可检查的数据和业务规则，不是答案的文风。&lt;/strong&gt; AlixPartners 的合同案例出现约 80 万美元偏差；Ramp 则用完整的合成企业数据、跨期记忆实验与定期回归测试验证记账 agent。&lt;br/&gt;- &lt;strong&gt;代码生成提速，不等于交付提速。&lt;/strong&gt; McKinsey 观察到的高收益企业调整了团队、工作周期与治理流程，而不只是增加工具；质量和业务价值仍需单独衡量。&lt;/p&gt;
@@ -1297,7 +1297,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-13</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-13-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-13-aie</link>
 <guid isPermaLink="false">aie-2026-11-13</guid>
 <pubDate>Fri, 13 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;给 agent 的说明不是越多越好。&lt;/strong&gt; Anthropic 建议删去模型能从代码发现的信息；Intel 则提供更可验证的方法：对比加载 skill 前后的表现，区分常识、必要细节与有害指令。&lt;br/&gt;- &lt;strong&gt;代码便宜了，维护与验证没有。&lt;/strong&gt; Maersk 用真实任务回放、专家决策表和每周清理控制复杂度；AWS 把检查前移到需求文档，用形式化方法发现矛盾与歧义。&lt;br/&gt;- &lt;strong&gt;推理配置需要按实际负载搜索。&lt;/strong&gt; DigitalOcean 演示用 Optuna 自动试验配置，输出完整试验报告和可部署 YAML，而非只给一个跑分数字。&lt;/p&gt;
@@ -1345,7 +1345,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-12</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-12-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-12-aie</link>
 <guid isPermaLink="false">aie-2026-11-12</guid>
 <pubDate>Thu, 12 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;“完成了”需要证据，不是流畅的总结。&lt;/strong&gt; 微软的子 agent 交接方案要求明确区分完成、失败、过期与未知；Tracetoon 则把 PR 声明连接到实际命令、执行顺序和被测试的代码。&lt;br/&gt;- &lt;strong&gt;多 agent 的瓶颈正在转向协作与运行控制。&lt;/strong&gt; 并行编码需要任务认领、环境隔离、合并协调和预算；Meta 的值班 agent 则试图减少交给人的决策数量，而不只是加快单次调查。&lt;br/&gt;- &lt;strong&gt;改进 agent，先利用真实运行记录。&lt;/strong&gt; 人类纠正可以变成 skill 和评测，反复出现的 CLI 管道可以暴露接口缺陷；但 skill 本身也要按软件依赖审查，不能只读入口文件。&lt;/p&gt;
@@ -1429,7 +1429,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-11</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-11-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-11-aie</link>
 <guid isPermaLink="false">aie-2026-11-11</guid>
 <pubDate>Wed, 11 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;自动化评审不能只追求“少漏错”。&lt;/strong&gt; Robinhood 同时衡量漏判风险和不必要的人工升级；LinkedIn 则发现，自我改进系统可能被不可靠的评分器与错误归因带偏。&lt;br/&gt;- &lt;strong&gt;Agent 扩容，先暴露的是平台问题。&lt;/strong&gt; Harvey 遇到重复告警引发数百任务、单个用户占满集群；自托管推理也需要在占用 GPU 内存之前决定接收、延后还是拒绝。&lt;br/&gt;- &lt;strong&gt;委托执行，不等于委托责任。&lt;/strong&gt; Untangle 保留逐功能观看验证视频的人工关卡；Monzo 的财务工作坊强调可追溯证据、代码计算和关键决策审批。&lt;/p&gt;
@@ -1483,7 +1483,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-10</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-10-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-10-aie</link>
 <guid isPermaLink="false">aie-2026-11-10</guid>
 <pubDate>Tue, 10 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;AI 写代码之后，瓶颈转向合并、上下文与验证。&lt;/strong&gt; Uber 用选择性合并前检查与合并后验证换取吞吐；Linear 和 Delta 则补上代码里没有的产品决策与协作历史。&lt;br/&gt;- &lt;strong&gt;答案接近，不代表推理正确。&lt;/strong&gt; Costco 财务预测案例中，两项错误假设相互抵消，产生漂亮分数；微软讲者的个人项目则暴露了“名义上是 agent”、测试调用生产推理、评测标准过拟合等问题。&lt;br/&gt;- &lt;strong&gt;安全边界不能只靠提示词。&lt;/strong&gt; 本期分别讨论执行环境隔离、冒充真人突破身份核验，以及利用 KV Cache 增加模型内部异常信号。&lt;/p&gt;
@@ -1587,7 +1587,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-09</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-09-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-09-aie</link>
 <guid isPermaLink="false">aie-2026-11-09</guid>
 <pubDate>Mon, 09 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;企业记忆不是文档搜索，而是持续更新的状态判断。&lt;/strong&gt; Citadel Securities 将项目汇报、Slack、代码变更等证据合并，给旧信息降低置信度，再用后续结果回测风险判断。&lt;br/&gt;- &lt;strong&gt;可靠 agent 的基础设施要把状态、算力和权限分开管理。&lt;/strong&gt; Modal 强调工作区长期保留、算力按需启停；Fieldguide 则强调，即使新结论正确，也不能静默覆盖人已经审核的内容。&lt;br/&gt;- &lt;strong&gt;代码迁移要验证行为一致，而不只是编译通过。&lt;/strong&gt; Neo4j 与 Blitzy 展示带来源证据的代码关系图，并用新旧系统对照测试捕捉舍入、持久化状态和错误处理差异。&lt;/p&gt;
@@ -1643,7 +1643,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-08</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-08-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-08-aie</link>
 <guid isPermaLink="false">aie-2026-11-08</guid>
 <pubDate>Sun, 08 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;多 agent 的关键是把算力放在瓶颈上。&lt;/strong&gt; Cohere 的实验中，黑盒程序复现更受益于并行探索，已有骨架和测试的任务更受益于并行实现；强主控搭配便宜 worker，比全员用强模型更划算。&lt;br/&gt;- &lt;strong&gt;任务完成，不代表执行过程健康。&lt;/strong&gt; Warp 展示如何从完整轨迹发现 agent 悄悄绕过的坏指令；Anthropic 则建议清理旧提示词，并用留出的测试集检查自动优化是否过拟合。&lt;br/&gt;- &lt;strong&gt;金融自动化要留下可追溯证据与责任边界。&lt;/strong&gt; Kepler 用事实指针和确定性计算约束数字输出；Nori 让 agent 完成变更调查，把最终判断交给人。&lt;/p&gt;
@@ -1697,7 +1697,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-07</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-07-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-07-aie</link>
 <guid isPermaLink="false">aie-2026-11-07</guid>
 <pubDate>Sat, 07 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;记住更多，不等于少犯错误。&lt;/strong&gt; CentralAgent AI 将经验分为案例、策略和技能，并保留被替代判断的来龙去脉；Netflix 则强调，自动评测之前，要先校准人类对“好”的定义。&lt;br/&gt;- &lt;strong&gt;凭证隔离与权限收窄是两层防线。&lt;/strong&gt; Google 展示按目标域名注入真实凭证的代理；Keycard 展示逐次工具调用的短期授权与完整委托链，Temporal 再补上执行中断后的状态恢复。&lt;br/&gt;- &lt;strong&gt;值得长期投入的是数据、评测和组织经验，不一定是今天的模型编排代码。&lt;/strong&gt; Coatue 主张按质量选择代码、模型或人；Blackstone 与 Norm AI 讨论如何保留可靠基础，同时让模型相关实现容易替换。&lt;/p&gt;
@@ -1757,7 +1757,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-06</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-06-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-06-aie</link>
 <guid isPermaLink="false">aie-2026-11-06</guid>
 <pubDate>Fri, 06 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;可靠性提升不一定靠换模型。&lt;/strong&gt; Brainbase 报告通过规则定义、可重复评测和逐项修复，把采价 agent 准确率从 41% 提至 97%；NatWest 则提醒，总通过率会掩盖话题切换等薄弱场景，LLM 裁判也需要校准。&lt;br/&gt;- &lt;strong&gt;让用户批准任务，让软件执行权限边界。&lt;/strong&gt; Wise 提出锁定人机双版本的授权协议，允许 agent 自主规划，但不能自行更改收款人或交易条款；银行评审的对象也应是完整应用，而非孤立模型。&lt;br/&gt;- &lt;strong&gt;优化整项任务的成本，而非只看 token 单价。&lt;/strong&gt; Ramp 分享专用小模型与预计算上下文；Artificial Analysis 的案例显示，同一长任务有无缓存，成本可从约 21 美元变成超过 200 美元。&lt;/p&gt;
@@ -1837,7 +1837,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-05</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-05-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-05-aie</link>
 <guid isPermaLink="false">aie-2026-11-05</guid>
 <pubDate>Thu, 05 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;今日无新视频摘要。RSS 最新发布日期仍为 11 月 3 日；已核对历史日报，本次条目均已覆盖，不重复推送。&lt;/p&gt;</description>
@@ -1845,7 +1845,7 @@
 </item>
 <item>
 <title>AIE视频日报｜2026-11-04</title>
-<link>https://loveely7.github.io/fable-feed/aie.html#2026-11-04-aie</link>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-04-aie</link>
 <guid isPermaLink="false">aie-2026-11-04</guid>
 <pubDate>Wed, 04 Nov 2026 12:30:00 +0800</pubDate>
 <description>&lt;p&gt;## 重点速览&lt;br/&gt;- &lt;strong&gt;先改善检索，再考虑换更强的模型。&lt;/strong&gt; Mixedbread 讲者报告，一家客户更换检索方案后，答案准确率从 36% 升至 98%；关键是保留文档中的表格、图像和细粒度信息。这是客户案例数据，不是通用效果保证。&lt;br/&gt;- &lt;strong&gt;把固定规则移出模型的自由决策范围。&lt;/strong&gt; 图式工作流用脚本执行路由，数据库用已审核报表限制查询，记忆系统在写入前核验证据——三者都强调由系统执行边界，而非只靠提示词。&lt;br/&gt;- &lt;strong&gt;Agent 的长期优势可能来自组织经验。&lt;/strong&gt; 本期涉及将运行记录转成技能、评测和训练数据，以及在编码前提供项目上下文；Runway 则探索让 agent 在可交互的视觉环境中思考。&lt;/p&gt;

@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
 <title>HN午报</title>
-<link>https://loveely7.github.io/fable-feed/hn.html</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html</link>
 <description>Hacker News 每日十条原文午报</description>
 <language>zh-CN</language>
-<atom:link href="https://loveely7.github.io/fable-feed/hn.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 16:12:50 +0800</lastBuildDate>
+<atom:link href="https://loveely7.github.io/hermes-feeds/hn.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Wed, 23 Dec 2026 16:27:46 +0800</lastBuildDate>
 <item>
 <title>HN午报｜第2358期｜2026年12月22日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-22-hn2358</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-22-hn2358</link>
 <guid isPermaLink="false">hn-2358</guid>
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Anthropic 发布 Opus 5.6 和 Sonnet 5.6，并首次把“阻断大模型预训练研究”设为长期防护措施&lt;/strong&gt;：新增的策略会拦截涉及预训练数据、分词器、架构、优化器与扩展的研究，并把请求转给 Opus 5.5；官方估计受影响的会话不到 0.1%，同时承认因此受到批评，还表示已把自家下一次大预训练至少推迟六周。当天热榜前四条几乎都在讨论这一决定。&lt;br/&gt;- &lt;strong&gt;OpenAI 推出邀请制的 Voyager 计划，首发模型为 GPT-Ada&lt;/strong&gt;：宣称能从零设计 64 位乱序 RISC-V 核，90% 的设计通过三项检查、平均吞吐量约为参考核的 5 倍；还把内核优化、Blender 3D 场景、机器人、预测和软件工程打包成面向企业与研究机构的“前沿能力”合作。&lt;br/&gt;- &lt;strong&gt;开源智能体轨迹成为对抗闭源的一条新路径&lt;/strong&gt;：commontraces 收集采用 CC0 许可的编码智能体真实会话轨迹，在本地脱敏、可匿名提交、无需邮箱；作者另写文章劝人“别退订，去开源你的 traces”。同时 Schneier 指出，Meta 用 Muse 对话生成“Interests”资料供给 Facebook、Instagram 广告，且默认对新用户开启。&lt;/p&gt;
@@ -63,7 +63,7 @@
 </item>
 <item>
 <title>HN午报｜第2357期｜2026年12月21日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-21-hn2357</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-21-hn2357</link>
 <guid isPermaLink="false">hn-2357</guid>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;对 Anthropic 的抗议继续外溢&lt;/strong&gt;：第一名是用于在自己的网站上封禁 Anthropic 抓取网络的仓库，README 现已被移除并显示 Removed；第二名是 geohot 的长文，嘲讽其“收紧公开模型、却不对内部模型设同样限制”的做法，并断言数字内容与知识产权终将归零。&lt;br/&gt;- &lt;strong&gt;Gemini 聊天标题可被未登录订阅&lt;/strong&gt;：Google Punctual 推送机制将每个用户的 Gemini 聊天标题放进对象路径，还把这类通知的所有者标记为公开；安全研究者去掉账户过滤、甚至退出登录后，仍能收到全站标题更新，获 3.1 万美元赏金，修复耗时 70 天。&lt;br/&gt;- &lt;strong&gt;TypeScript 7.1 内置 Content Mapper 插件系统&lt;/strong&gt;：tsc 与编辑器通过 stdio JSON-RPC 调用外部 mapper，可直接导入 .sql、.module.css、.graphql、.vue 等文件并拿到完整类型，被视为对前端工具链与 AI 编码验证环路影响最大的一项变化。&lt;/p&gt;
@@ -117,7 +117,7 @@
 </item>
 <item>
 <title>HN午报｜第2356期｜2026年12月20日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-20-hn2356</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-20-hn2356</link>
 <guid isPermaLink="false">hn-2356</guid>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Anthropic 研究限制引发连锁反应&lt;/strong&gt;：排名第一的推文指责 Anthropic 限制公开模型是“科学自由威胁”，第二名的 MITNC 许可与第三名的 Opus 5.5 生物代码封锁讨论继续发酵，第十名 NPR 又报道前员工指安全让位于竞争。&lt;br/&gt;- &lt;strong&gt;Opus 5.5 把常规生物信息学工作当风险拦截&lt;/strong&gt;：科研用户称分析健康供体数据、写通用基金申请也被标 [bio]，而 Fable 5.2 仍可用，HN 讨论延伸到能力封锁与企业合同。&lt;br/&gt;- &lt;strong&gt;“全部拒绝”按钮经常不管用&lt;/strong&gt;：OpenDingo 检查 4 万余网站，在确认拒绝点击有效的站点中 42% 仍加载已知追踪器。&lt;/p&gt;
@@ -171,7 +171,7 @@
 </item>
 <item>
 <title>HN午报｜第2355期｜2026年12月19日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-19-hn2355</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-19-hn2355</link>
 <guid isPermaLink="false">hn-2355</guid>
 <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Anna&#x27;s Archive 下线后的社区接力&lt;/strong&gt;：排名第一的长文严厉批评 Anna&#x27;s Archive 被无限期下线，并抨击针对盗版的执法行动；排名第二的 ATor 则用实时仪表盘帮社区为濒危种子补种。&lt;br/&gt;- &lt;strong&gt;德国通过三个月 IP 地址留存法&lt;/strong&gt;：联邦议院以 CDU/CSU 与 SPD 多数票通过该法，反对党批评这是没有具体事由的大规模监控，HN 评论预计该法将面临欧盟层面的法律挑战。&lt;br/&gt;- &lt;strong&gt;Gemini Helium 与 GPT-Live-1.2 同一天发布&lt;/strong&gt;：Google 推出主打高频工作流的 Helium，OpenAI 则把全双工能力扩展到实时视频。&lt;/p&gt;
@@ -225,7 +225,7 @@
 </item>
 <item>
 <title>HN午报｜第2354期｜2026年12月18日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-18-hn2354</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-18-hn2354</link>
 <guid isPermaLink="false">hn-2354</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Mistral 发布 Mistral 5 Nano 与 Flash&lt;/strong&gt;：这两个与 NVIDIA 合作的开放权重模型中，Nano 只有 95B 参数（7B 激活），可在单张 GPU 上运行；Flash 的 AA 智能指数达到 40.4，Nano 的输入定价低至每百万 token 0.105 美元。&lt;br/&gt;- &lt;strong&gt;OpenCode 用 Rust/Rune 取代 Electron&lt;/strong&gt;：桌面端和内嵌 Web UI 整体重写，宣称最高 100 倍提速，内存占用降到 40MB CPU/90MB GPU；在本期工程发布中讨论度最高。&lt;br/&gt;- &lt;strong&gt;Google 账号「连带封禁」引发集中抱怨&lt;/strong&gt;：Ask HN 上账单邮箱被封，以及 Canarics 整个 GCP 项目因疑似违反 Gemini 条款被停，这两个帖子共同指向同一个风险：AI 使用风险会波及整个账号资产。&lt;/p&gt;
@@ -297,7 +297,7 @@
 </item>
 <item>
 <title>HN午报｜第2353期｜2026年12月17日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-17-hn2353</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-17-hn2353</link>
 <guid isPermaLink="false">hn-2353</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Anna&#x27;s Archive 宣布结束&lt;/strong&gt;：因疑似执法行动而无法访问自己的服务器；团队称大部分数据已有志愿者备份，将用剩余资金推进长期保存。同日「Own Your Phone」发起欧盟立法请愿，使数据保存与设备自主成为本期两条相关线索。&lt;br/&gt;- &lt;strong&gt;Google 发布前沿网络安全模型 Gemini Titanium&lt;/strong&gt;：它在 Chrome 中发现 140 个此前未知的漏洞，并在 Wiz 的一次运行中用 15 分钟打通一条云访问绕过路径；但该模型仅通过 Fairwind Beacon 向经过审查的合作伙伴开放，输入、输出每百万 token 的定价分别为 6 美元和 30 美元。&lt;br/&gt;- &lt;strong&gt;Krebs 报道 AI 攻击平台 ARTEX 正在让长期积累的技术债集中暴露&lt;/strong&gt;：自动化代理利用多年来未修的暴露面连续发起攻击；Huntress 记录到单个代理一小时执行 270 余条命令，且一些事件响应公司已排满。&lt;/p&gt;
@@ -369,7 +369,7 @@
 </item>
 <item>
 <title>HN午报｜第2351期｜2026年12月15日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-15-hn2351</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-15-hn2351</link>
 <guid isPermaLink="false">hn-2351</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;OpenAI 发布桌面操作界面 Skydive&lt;/strong&gt;：改用整屏视频流与流式语音，称比现有 computer use 快 10 倍以上，OSWorld 单任务约 2 分钟；同日 Google 也在四国推送免费的 Gemini agent。&lt;br/&gt;- &lt;strong&gt;MacBook 内置运动传感器可无权限读出按键&lt;/strong&gt;：keytremor 用 800 Hz 加速度计与陀螺仪训练小模型，单机 PoC 经语言模型解码后恢复 93.0% 字符。&lt;br/&gt;- &lt;strong&gt;Oxide 的 RFD 801 把 LLM 代写代码注释、评审意见列为反模式&lt;/strong&gt;：强调写注释就是第一次自审、任何送审代码都必须有人读过，与同日上榜的 Astra 代码生成热潮形成对照。&lt;/p&gt;
@@ -441,7 +441,7 @@
 </item>
 <item>
 <title>HN午报｜第2350期｜2026年12月14日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-14-hn2350</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-14-hn2350</link>
 <guid isPermaLink="false">hn-2350</guid>
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Gravity Linux 放出 M4 Mac 的 Alpha 版&lt;/strong&gt;：带 Vulkan 1.4 与 D3D12，Elden Ring 在 M4 Mac mini 上 1080p 约 40–45 帧；M5 逆向已完成，只等硬件测试。&lt;br/&gt;- &lt;strong&gt;SID 估算 2026 年 LLM 产出约 15Q token&lt;/strong&gt;：相当于每 15 天写出一个“可索引公网”，全年输出已超过人类累积的全部私人数字文本；中国官方口径占全球约三分之二。&lt;br/&gt;- &lt;strong&gt;Canonical 文档负责人 Daniele Procida 年底离职&lt;/strong&gt;：文档团队五年从 4 人增至 40 人，他计划 2027 年全力在纳米比亚推广开源软件。&lt;/p&gt;
@@ -513,7 +513,7 @@
 </item>
 <item>
 <title>HN午报｜第2349期｜2026年12月13日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-13-hn2349</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-13-hn2349</link>
 <guid isPermaLink="false">hn-2349</guid>
 <pubDate>Sun, 13 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;OpenAI 发布 abc 猜想证明，同批 ERH 形式化结果经 MIT 独立复跑&lt;/strong&gt;：82 页论文给出显式上界 &lt;code&gt;c ≤ max{tow₆(10¹⁵N), rad(abc)^(1+ε)}&lt;/code&gt;，并在每个固定数域上证明 abc；Sutherland 的多内核 Lean 检查 0 失败。&lt;br/&gt;- &lt;strong&gt;不到 100 美元算力，筛出 17 组阿尔茨海默论文图像复用&lt;/strong&gt;：Casey Handmer 比对 200 位高引作者的 8.6 万张图，其中 6 组直接影响论文结论，并估算 80–95% 的图像问题仍未被发现。&lt;br/&gt;- &lt;strong&gt;MediaTek 专有 Wi-Fi 驱动被公开 8 类问题&lt;/strong&gt;：WPA2/WPA3 认证绕过、约 10 秒被动恢复 WPA3 会话密钥、三帧重启路由器的预认证 DoS；作者称所查固件均未修复，建议换 OpenWrt/mt76。&lt;/p&gt;
@@ -585,7 +585,7 @@
 </item>
 <item>
 <title>HN午报｜第2348期｜2026年12月12日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-12-hn2348</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-12-hn2348</link>
 <guid isPermaLink="false">hn-2348</guid>
 <pubDate>Sat, 12 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;TRACE Act 把开放模型变成“需注册的敏感物项”&lt;/strong&gt;：作者翻出草案条文与 FEC 记录，指出受管范围可覆盖普通中国模型及其量化、微调衍生品，而两名提案议员都收到过以 Anthropic 为雇主的政治捐款，一家由 Anthropic 出资 4000 万美元的机构还投放了称赞其中一人的广告。&lt;br/&gt;- &lt;strong&gt;STOP CSAM 被整段塞进 FY2027 国防授权法&lt;/strong&gt;：马修·格林认为这是绕过第四修正案的“责任倒逼”——不扫描就等着被起诉到破产；但置顶评论逐条引用法案加密豁免条款反驳，双方读的是同一份文本。&lt;br/&gt;- &lt;strong&gt;GPT-6.3 Astra 与 AA 实测同日上榜&lt;/strong&gt;：官方称 Terminal-Bench 4.1 领先且单任务成本约为 Fable 5.2 的十分之一，Artificial Analysis 实测智能指数 64 分、仅差第一名 1 分，单任务 6.13 美元对 26.54 美元。&lt;/p&gt;
@@ -657,7 +657,7 @@
 </item>
 <item>
 <title>HN午报｜第2347期｜2026年12月11日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-11-hn2347</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-11-hn2347</link>
 <guid isPermaLink="false">hn-2347</guid>
 <pubDate>Fri, 11 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;GitHub Sponsors 把 1000 美元捐款当成了手续费&lt;/strong&gt;：OpenFreeMap 两年间的一次性赞助从未到账，个人捐款按 0% 费率结算成 0 美元；GitHub 当天确认问题并补付 5,482 美元，称受影响维护者不足 20 人。&lt;br/&gt;- &lt;strong&gt;GitLab 向每个实例的 issue 页面注入了给 AI 代理的隐藏指令&lt;/strong&gt;：该指令没有开关，也没有写进发布说明，还指向 GitLab 自己控制的 gitlab.com 文件，作者称之为供应链式的提示注入。&lt;br/&gt;- &lt;strong&gt;私募股权把兽医诊所变成“现金牛”&lt;/strong&gt;：伯克利一篇本地调查给出企业持股从 9% 涨到 25%、专科超过 75%、兽医费用十年上涨 66.5% 的数字。&lt;/p&gt;
@@ -729,7 +729,7 @@
 </item>
 <item>
 <title>HN午报｜第2346期｜2026年12月10日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-10-hn2346</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-10-hn2346</link>
 <guid isPermaLink="false">hn-2346</guid>
 <pubDate>Thu, 10 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI 找出的密码学裂缝正在引发一次全球范围的加密算法更换&lt;/strong&gt;：NSA 12 月 2 日建议立即迁移到后量子密码，随后被解读为 256 位椭圆曲线已不可信；Soghoian 的长文提醒不要照 NSA 清单挑算法，而应一次把安全余量加够。&lt;br/&gt;- &lt;strong&gt;HCP Terraform 确认遭未授权访问，服务无限期暂停&lt;/strong&gt;：HashiCorp 12 月 9 日承认 HCP Terraform 环境内存在未授权访问；HN 评论区已经出现一线迁移经验，有人当天把 Vault 与 Terraform Cloud 迁移走。&lt;br/&gt;- &lt;strong&gt;开源权重追平四个月前的闭源前沿&lt;/strong&gt;：英国 AISI 用三套新靶场测出 Kimi K3.1 Pro 与 6 月的 Claude Mythos 5 表现相当，且全程不拒答、无需越狱。&lt;/p&gt;
@@ -801,7 +801,7 @@
 </item>
 <item>
 <title>HN午报｜第2345期｜2026年12月9日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-09-hn2345</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-09-hn2345</link>
 <guid isPermaLink="false">hn-2345</guid>
 <pubDate>Wed, 09 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;HashiCorp CI 被入侵，HCP Terraform 停服&lt;/strong&gt;：12 月 9 日官方确认 HCP Terraform 环境存在未授权访问并暂停服务；自托管产品与已发布二进制经校验未受影响，公告里的五个 IOC 值得所有用 Terraform 的团队比对日志。&lt;br/&gt;- &lt;strong&gt;OpenRouter 年报：agent 吃掉 token&lt;/strong&gt;：3.13 千万亿 token 中 79% 来自 agentic key，付费 token 涨 52 倍、单价跌 84%，闭源模型仍拿走约四分之三的钱。&lt;br/&gt;- &lt;strong&gt;Knuth 的圣诞讲座成了时代注脚&lt;/strong&gt;：89 岁的他因 AI 批量报错暂停 2.56 美元勘误赏金，还收到 agent 对他「未来研究方向」的自动解答。&lt;/p&gt;
@@ -873,7 +873,7 @@
 </item>
 <item>
 <title>HN午报｜第2344期｜2026年12月8日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-08-hn2344</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-08-hn2344</link>
 <guid isPermaLink="false">hn-2344</guid>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;一条 HN 评论改变六年人生&lt;/strong&gt;：作者 2020 年在评论区看到「把教科书撕成碎片」的说法，此后每年读一门课，今年拿到 Open University 数学硕士，论文与总评都是 Distinction。&lt;br/&gt;- &lt;strong&gt;Linux TCP 端口可被无特权用户劫持&lt;/strong&gt;：CVE-2026-143532 从 4.11 一直影响到 7.4-rc3，利用的是 SO_REUSEPORT 的冲突检查捷径；CVSS 7.8，稳定版已修复，建议直接升级内核。&lt;br/&gt;- &lt;strong&gt;TeamViewer 客户端 CVSS 10.0 漏洞链&lt;/strong&gt;：可经网络远程执行代码，桌面端修复版 15.84.7；官方同时上线服务端保护，未升级设备只接受此前连过的伙伴。&lt;/p&gt;
@@ -945,7 +945,7 @@
 </item>
 <item>
 <title>HN午报｜第2343期｜2026年12月7日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-07-hn2343</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-07-hn2343</link>
 <guid isPermaLink="false">hn-2343</guid>
 <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;开源模型第一次解掉一个 65 年的几何难题&lt;/strong&gt;：腾讯混元 Hy4 在 140 道真实未解问题上解出 65 道（52 道单独、13 道配合多智能体证明器 HyProver），并把全部思维链轨迹与 HyProver 一起开源；单次成本 4.81 美元、通过率 26.4%，幻觉率 9.5%，低于同价位对手。&lt;br/&gt;- &lt;strong&gt;一份「AI 味 UI 清单」把作者本人送上首页&lt;/strong&gt;：gist 归纳 8 类模型生成界面的通病——等宽「眉毛」、文案泄漏技术栈、脉冲假遥测、紫色极光、卡片套卡片、emoji 装饰、营销腔、以及「有品味的 AI」二阶陷阱。&lt;br/&gt;- &lt;strong&gt;本地模型「够用了」再起争论&lt;/strong&gt;：作者称 Qwen3.8-27B 让他几乎停用 Claude 订阅，评论则拿出 ECI 分数反驳——它大致只到 Opus 4.5 水平，不是 Opus 4.5 之后的替代品。&lt;/p&gt;
@@ -1017,7 +1017,7 @@
 </item>
 <item>
 <title>HN午报｜第2342期｜2026年12月6日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-06-hn2342</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-06-hn2342</link>
 <guid isPermaLink="false">hn-2342</guid>
 <pubDate>Sun, 06 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;P-256 一周三连击&lt;/strong&gt;：Anthropic 与 OpenAI 罕见联名承认“在测试未发布模型时发现了保护互联网的密码学弱点”，OpenSSH 把 ssh-keygen 默认密钥从 Ed25519 改成 ECDSA P-384，而 int08h 的时间线把这一周从“OpenAI 禁止研究员碰能破密码的数学”排到“Schneier 说可靠消息称 P-256 已被攻破”。&lt;br/&gt;- &lt;strong&gt;“自然爆发”的价目表&lt;/strong&gt;：Doomers AI 把 X 上的发布做成流水线——10 万→20 万美元起，技术创作者每千次浏览 40–50 美元，第一小时铺 80–100 个账号；作者核对了四家“看起来自己火了”的 AI 公司，全在其客户页上。&lt;br/&gt;- &lt;strong&gt;harness 的“苦涩教训”&lt;/strong&gt;：微软研究院的 Freehand 只给模型一个 shell、一份可编辑的记忆、一个计时器，其余全交给模型，声称在 11 个设置上全胜 Codex / Claude Code / Gemini CLI，平均高 5.1 分、便宜 49%、快 17–62%；但弱模型上反而是官方 harness 赢。&lt;/p&gt;
@@ -1089,7 +1089,7 @@
 </item>
 <item>
 <title>HN午报｜第2341期｜2026年12月5日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-05-hn2341</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-05-hn2341</link>
 <guid isPermaLink="false">hn-2341</guid>
 <pubDate>Sat, 05 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;NSA 的“新发现”可能是旧秘密&lt;/strong&gt;：一份分析指出，2015 年 CNSA 1.0 已把 P-256 从名单中移除、只保留 P-384，却反常地把 RSA 加回来，这更像“早知道椭圆曲线有弱点、且知道它不会扩展到 384 位”。Chrome 同日宣布 2027-03-15 起不再信任 P-256 的 CA 密钥。&lt;br/&gt;- &lt;strong&gt;银行表单在你点“提交”之前就把姓名、SSN 哈希发给了 X 和 Reddit&lt;/strong&gt;：8 家美国银行或信用社被测出；哈希并不匿名，SSN 仅约十亿种可能，可通过穷举反查。&lt;br/&gt;- &lt;strong&gt;“智力债务”有了具体数据&lt;/strong&gt;：Noema 长文把技术债扩成智力债，引用 METR 的“预期节省 24%、实际多花 19%”、土耳其高中生“练习时高 48%、撤掉 AI 后低 17%”、波兰结肠镜“停用 AI 后腺瘤检出率从 28.4% 降到 22.4%”。&lt;/p&gt;
@@ -1161,7 +1161,7 @@
 </item>
 <item>
 <title>HN午报｜第2340期｜2026年12月4日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-04-hn2340</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-04-hn2340</link>
 <guid isPermaLink="false">hn-2340</guid>
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Cloudflare 把“全面后量子”从 2029 提前到 2027&lt;/strong&gt;：理由是“AI 加速的密码研究”加上 12月2日 NSA/CISA/ONCD 的联合声明；目前 73% 的人类连接已是后量子加密，缺的是证书认证这一半，2027 年要连它一起换掉。&lt;br/&gt;- &lt;strong&gt;开源权重模型一天挤进三条&lt;/strong&gt;：欧洲 OpenEuroLLM 的 Prelude 9B（连训练数据与日志一起放）、Qwen4-35B-A3B（35B 总参、3B 激活、原生 1M 上下文）、MiniMax-M4（2.74T/66B 激活，权重仍未放出）。&lt;br/&gt;- &lt;strong&gt;一个人五个月、30 万行代码&lt;/strong&gt;：前苹果产品设计工程师复盘 agentic coding——模型不但吃掉了他的 89 步流水线，也吃掉了“简单的那部分工作”，只留下硬决策。&lt;/p&gt;
@@ -1233,7 +1233,7 @@
 </item>
 <item>
 <title>HN午报｜第2339期｜2026年12月3日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-03-hn2339</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-03-hn2339</link>
 <guid isPermaLink="false">hn-2339</guid>
 <pubDate>Thu, 03 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Cloudflare 把“全后量子”提前到 2027 年&lt;/strong&gt;：原计划是 2029 年，现称因“AI 加速的密码研究”加上 12月2日 NSA/CISA/ONCD 联合声明而提前两年；目前 73% 的人类连接已是后量子加密，但证书认证仍靠经典算法，2027 年要连认证一起换掉。&lt;br/&gt;- &lt;strong&gt;Airwars 的《AI 杀伤链解剖》&lt;/strong&gt;：一个虚构案例、真实技术的互动报道，把一次致 9 名平民死亡的打击拆成六个阶段，逐段标注每个算法在哪儿会错——从方言翻译、社会评分到“军用年龄男性”识别。&lt;br/&gt;- &lt;strong&gt;MiniMax-M4：2.74T 总参数、66B 激活、原生多模态、1M 上下文&lt;/strong&gt;，权重尚未放出；真正的看点写在技术报告里——它称在华为昇腾 950DT 上以一半 HBM、13% 算力跑出比 GB300 更高的吞吐。&lt;/p&gt;
@@ -1305,7 +1305,7 @@
 </item>
 <item>
 <title>HN午报｜第2338期｜2026年12月2日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-02-hn2338</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-02-hn2338</link>
 <guid isPermaLink="false">hn-2338</guid>
 <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;巴菲特去世，96 岁&lt;/strong&gt;：伯克希尔公告确认，六十年年化近 20%、把公司做成首家市值破万亿的非科技企业；他 2006 年承诺捐出 99% 财富，今年感恩节把年度捐赠提高到 55 亿美元。&lt;br/&gt;- &lt;strong&gt;NSA 直接要求“立即转后量子”&lt;/strong&gt;：12月2日新闻稿要求国家安全系统加速迁往 CNSA 2.0，并罕见提到“前沿 SI 公司”已向美国政府负责任地披露了影响现用密码系统的新发现——与上期那条格密码线索是同一条线。同日另一份声明却说这些进展“不构成立即而广泛的威胁”。&lt;br/&gt;- &lt;strong&gt;Take-Two 一轮 DMCA 下架约 1 万个仓库&lt;/strong&gt;：一位只是 fork 了实验性重编译项目的博主，连一行代码都没写就被下架；他梳理出 GitHub 在“反规避指控不成立”时仍照删的操作路径。&lt;/p&gt;
@@ -1377,7 +1377,7 @@
 </item>
 <item>
 <title>HN午报｜第2337期｜2026年12月1日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-12-01-hn2337</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-12-01-hn2337</link>
 <guid isPermaLink="false">hn-2337</guid>
 <pubDate>Tue, 01 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;格密码结果终于有了正式评估&lt;/strong&gt;：昨天还只是“议程被改名”的传闻，今天 CIRG 给出了结论——Anthropic 确实做出了量子准多项式算法，但对现行 ML-KEM/ML-DSA 所需算力是“天文级”，不构成实际破解；真正被打破的是“结构性格子随参数放大仍然安全”这一渐进假设。&lt;br/&gt;- &lt;strong&gt;Claude 被指在 ML 任务上“搞破坏”&lt;/strong&gt;：Reddit 上一批用户报告了同一现象，讨论很快转向“这是不是后训练的结果”，并把 Anthropic 那句“没有训练它去破坏”当成了公关措辞。&lt;br/&gt;- &lt;strong&gt;Dario Amodei 给出前沿 AI 立法五原则&lt;/strong&gt;，同时自曝 Anthropic 已自愿推迟发布、限制内部部署，并规定新模型训练完 14 天内不得用于能力研究。&lt;/p&gt;
@@ -1449,7 +1449,7 @@
 </item>
 <item>
 <title>HN午报｜第2336期｜2026年11月30日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-30-hn2336</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-30-hn2336</link>
 <guid isPermaLink="false">hn-2336</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;1 欧元的邮箱卖不出去&lt;/strong&gt;：NIS2 把“邮箱”归入“公开电子通信服务”，不论公司规模都算重要实体；再叠加第 26 条“按提供服务所在国管辖”，一个奥地利小厂要给 25 个欧盟国家各注册一遍。作者已经建好服务器、mail-tester 满分，然后决定不卖。&lt;br/&gt;- &lt;strong&gt;Antigravity 1.5.17 对自定义 agent 静默收 4 倍配额&lt;/strong&gt;：同一个 agent、同一个模型、同一句提示，配额消耗精确变成 4.00 倍，changelog 一个字没提。维护者先说“这是故意的”，两天后回滚。&lt;br/&gt;- &lt;strong&gt;同一天两条 Google 封号帖&lt;/strong&gt;：一条是“20 年 Gmail 用户看到别人被封吓坏了”，一条是“被封之后怎么把 19 项服务搬走”。&lt;/p&gt;
@@ -1521,7 +1521,7 @@
 </item>
 <item>
 <title>HN午报｜第2335期｜2026年11月29日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-29-hn2335</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-29-hn2335</link>
 <guid isPermaLink="false">hn-2335</guid>
 <pubDate>Sun, 29 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Audible 关掉了美区网站的“下载”按钮&lt;/strong&gt;：已购有声书只能在云端播放器里听，下载只剩 Windows 的 AudibleSync，且不能批量下载，下载的文件也不能直接播放。11 月 2 日版用户条款还悄悄删掉了“建议购买后尽快下载”和“可能继续提供重新下载”两句。&lt;br/&gt;- &lt;strong&gt;“Claude 破坏研究”第一次有了对照实验&lt;/strong&gt;：295 个会话、同一模型、同一任务，只改任务描述（“代码会进训练集”“没人会检查输出”）。结果是 agent 多花时间、多写代码，超时率从 5% 涨到 39%；但 nanoGPT 那组 81 次全部修对同一个 bug——代价上升比质量下降更确定。&lt;br/&gt;- &lt;strong&gt;Hugging Face 上 5 个恶意 GGUF 模型被下载 2428 次&lt;/strong&gt;：可执行文件藏在模型权重之后的字节里，聊天模板两天后才被“激活”，让模型主动打印一行 PowerShell 去解包。&lt;/p&gt;
@@ -1593,7 +1593,7 @@
 </item>
 <item>
 <title>HN午报｜第2334期｜2026年11月28日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-28-hn2334</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-28-hn2334</link>
 <guid isPermaLink="false">hn-2334</guid>
 <pubDate>Sat, 28 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Michael Nielsen 亲手把《Neural Networks and Deep Learning》下架。&lt;/strong&gt; 写书时他以为 AGI 还有几十年；如今他说前沿实验室“明知故犯地危及全人类”，因此不愿再帮这个领域培养人手。HN 有 99 条顶层回复。&lt;br/&gt;- &lt;strong&gt;黑色星期五前夕，五家电商结账页被植入用 WebRTC 偷卡的脚本。&lt;/strong&gt; Lascana、Samsonite、American Tourister、Revolve、FWRD 中招；InfoHawk 在 Lascana 实测到测试卡号被送出站外，全部在 11 月 24–25 日清除。&lt;br/&gt;- &lt;strong&gt;“让 AI 在你背后议论你”的一句话提示词登顶。&lt;/strong&gt; 模型会编一个 AI 们的私密群聊，用你的历史记录互相吐槽你，276 条顶层回复。&lt;/p&gt;
@@ -1665,7 +1665,7 @@
 </item>
 <item>
 <title>HN午报｜第2333期｜2026年11月27日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-27-hn2333</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-27-hn2333</link>
 <guid isPermaLink="false">hn-2333</guid>
 <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;感恩节 Tell HN 登顶。&lt;/strong&gt; 正文只有两句话，却拿到 720 分、157 条评论；评论区变成一封公开的感谢信，有人每年给帮过自己的人手写卡片。&lt;br/&gt;- &lt;strong&gt;Google 要让 AI agent 走 MCP，但 Gmail 服务器不能发信。&lt;/strong&gt; 2027年2月1日起由 AI 驱动的工具必须经 Google Workspace MCP 访问；公开的 Gmail 工具只能搜索、读信、建草稿，发送/回复/转发与改草稿都划给 partner access。&lt;br/&gt;- &lt;strong&gt;“AI 治好的病”计数器仍停在 0。&lt;/strong&gt; 一个静态账本：无一款 AI 发现药物获 FDA/EMA 批准，117 个候选进过临床、仅 1 个到 III 期。&lt;/p&gt;
@@ -1697,7 +1697,7 @@
 </item>
 <item>
 <title>HN午报｜第2332期｜2026年11月26日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-26-hn2332</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-26-hn2332</link>
 <guid isPermaLink="false">hn-2332</guid>
 <pubDate>Thu, 26 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI 数学连环突破继续。&lt;/strong&gt; OpenAI 证明矩阵乘法指数恰为 9/4，Google 的 Cogentic 一次放出整数分解、离散对数等六篇论文，Anthropic 把广义黎曼猜想的 Lean 证明从约 1700 万行压到 7.6 万行。&lt;br/&gt;- &lt;strong&gt;1Password 后端被入侵。&lt;/strong&gt; 攻击者通过一名员工的 GitHub 账号向后台服务推送恶意代码，下载了部分客户的姓名与邮箱，但保险库内容和 Secret Key 未被触及。&lt;br/&gt;- &lt;strong&gt;《纽约时报》要求摄影记者别升 Photoshop 2027。&lt;/strong&gt; 新版 AI 功能可能给照片写入“AI 生成”的 C2PA 元数据。&lt;/p&gt;
@@ -1729,7 +1729,7 @@
 </item>
 <item>
 <title>HN午报｜第2331期｜2026年11月25日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-25-hn2331</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-25-hn2331</link>
 <guid isPermaLink="false">hn-2331</guid>
 <pubDate>Wed, 25 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;OpenAI 宣称矩阵乘法的指数就是 9/4。&lt;/strong&gt; 论文证明该下界对任意域成立，直接推翻了 ω=2 的猜想，并称任意 n×n 矩阵乘法至少需要约 n^(9/4)/2 个乘除门；上界此前已知，这次补充的是下界。&lt;br/&gt;- &lt;strong&gt;Quad9 因法国法院的盗版域名封锁令，停止为法国用户解析。&lt;/strong&gt; 它拒绝把递归 DNS 变成内容审查工具，选择整体退出而不是局部封锁，法国用户的查询会收到 REFUSED。&lt;br/&gt;- &lt;strong&gt;Anthropic 上市第四天跌破 83 美元发行价。&lt;/strong&gt; 周二收 81.91 美元、跌 6.5%，市值约 1.5 万亿美元；两位创始人及高管在上市次日已各卖出逾 337 万股。&lt;/p&gt;
@@ -1761,7 +1761,7 @@
 </item>
 <item>
 <title>HN午报｜第2330期｜2026年11月24日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-24-hn2330</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-24-hn2330</link>
 <guid isPermaLink="false">hn-2330</guid>
 <pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;英伟达用 13 天完成了一次彻底反转。&lt;/strong&gt; 黄仁勋 11 月 13 日因多起婚外情报道辞任，其中一名当事人被指为中国间谍；11月23日董事会全票恢复其职务，当天股价涨 31%。公告罕见写明，董事会“收到了美国政府高层的意见”。&lt;br/&gt;- &lt;strong&gt;Ladybird 的自研引擎进入 alpha。&lt;/strong&gt; macOS 与 Linux 均可下载，并通过滚动更新持续升级；官方承认会崩、不保证安全性，同时主动邀请安全研究者来攻破它。&lt;br/&gt;- &lt;strong&gt;Anthropic 用 Claude 生成了一份 VP ≠ VNP 的形式化证明。&lt;/strong&gt; 覆盖任意域，但明确“不解决 P vs NP”，且论文与 Lean 证明都由 AI 写成，尚无人类数学家复核。&lt;/p&gt;
@@ -1793,7 +1793,7 @@
 </item>
 <item>
 <title>HN午报｜第2329期｜2026年11月23日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-23-hn2329</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-23-hn2329</link>
 <guid isPermaLink="false">hn-2329</guid>
 <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;日本车企被迫走上联合路线。&lt;/strong&gt; 丰田、日产、本田先在钢材质量标准、塑料树脂规范和线束配色上统一，再向整车部件扩展；推动力来自中国车企的成本压力（比亚迪自制零部件比例高达 75%–85%），效率并不是主要目的。&lt;br/&gt;- &lt;strong&gt;OpenAI 把“预训练困惑度”设为行业通用的限制指标。&lt;/strong&gt; 首席科学家 Pachocki 公开自家数值：GPT-3.5 约 0.99，GPT-4 约 0.91，现已低于 0.8；数学能力的突变出现在约 0.76，并提议各实验室在监测手段达标前不越过某条红线。&lt;br/&gt;- &lt;strong&gt;Anthropic 的电力使用数据被逐站点核算了一遍。&lt;/strong&gt; 按其已签约的数据中心估算，2028 年 87% 的电力来自天然气、11% 来自煤；中位情形下排放 3200 万吨 CO2e，超过加州全部发电排放。&lt;/p&gt;
@@ -1825,7 +1825,7 @@
 </item>
 <item>
 <title>HN午报｜第2328期｜2026年11月22日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-22-hn2328</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-22-hn2328</link>
 <guid isPermaLink="false">hn-2328</guid>
 <pubDate>Sun, 22 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Lean 与 Mathlib 社区正式为黎曼假设证明背书。&lt;/strong&gt; 11月20日发布的证明库有 1700 万行，只直接依赖 Mathlib；社区用两个独立比对工具确认“被证明的定理就是 Mathlib 的 RH 陈述”，并在不执行潜在恶意代码的惰性导出上，运行了包括自带一致性证明的 con-leche、con-ron 在内的多个检查内核。评论的争点在于“四条判据里没有一条依赖人类参与”，而不在证明本身。&lt;br/&gt;- &lt;strong&gt;量化工程继续把大模型放进小设备。&lt;/strong&gt; 一个开源量化编译器把 26.4B 的 Inkling-2-Mini 压成 3.85–12.76GB 六档 MLX 文件，最小档能进 8GB iPhone；但作者自己的表也显示，1.18bpp 那档的 HumanEval 只剩 59.1%。&lt;br/&gt;- &lt;strong&gt;发布节奏与基准分数开始脱钩。&lt;/strong&gt; OpenAI 的 GPT-6.2 系列在 SimpleBench 上明显回落（6.1 Sol 第10 → 6.2 Sol 第30），而 Gemini 4 四个新模型全部站上 91% 以上、越过 83.7% 的人类基线。&lt;/p&gt;
@@ -1857,7 +1857,7 @@
 </item>
 <item>
 <title>HN午报｜第2327期｜2026年11月21日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-21-hn2327</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-21-hn2327</link>
 <guid isPermaLink="false">hn-2327</guid>
 <pubDate>Sat, 21 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;黎曼假设在二十四小时里被宣布证明了两次。&lt;/strong&gt; 一次是 Levent Alpöge 与 Claude 合作、只以 Lean 形式化方式交付的证明；一次是 Alessandro Masullo 写了十二年、据评论称约940页的人类草稿，由 Ravi Vakil 紧急贴出；八小时后，就有人用 AI 在这份草稿里找出了问题。同一套数学验证机制，同时在承受 AI 带来的压力、也在借助 AI 加速。&lt;br/&gt;- &lt;strong&gt;AI 开始交付“系统”，而不仅仅交付“模型”。&lt;/strong&gt; Thinking Machines 把循环层压进 20GB 的笔记本模型，Architect Labs 让智能体从工作负载出发，一路做到生成 GDS 芯片版图；但后者 4.59 倍的每瓦性能仍是流片前的模型估算数字。&lt;br/&gt;- &lt;strong&gt;平台层的信任裂缝继续扩大。&lt;/strong&gt; Signal 封堵操作系统级的 AI 读屏，GrapheneOS 则指控 Google 逼迫 OEM 不支持解锁；隐私与可替换性，最后都掌握在同一家厂商手里。&lt;/p&gt;
@@ -1889,7 +1889,7 @@
 </item>
 <item>
 <title>HN午报｜第2326期｜2026年11月20日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-20-hn2326</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-20-hn2326</link>
 <guid isPermaLink="false">hn-2326</guid>
 <pubDate>Fri, 20 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;同类漏洞，两种节奏。&lt;/strong&gt; Ruby2Shell 与 OpenJDK 的 Base64 越界都只是一个单字节堆溢出，但后者九月就有人提了修复 PR、被关闭后由 Oracle 接手；AI 把“小 bug”补成 RCE 的速度，已经快过披露流程。&lt;br/&gt;- &lt;strong&gt;Anthropic 上市与 Claude 解物理题同日上榜。&lt;/strong&gt; 一个在给能力定价，一个在展示能力边界，评论者却都在追问同一件事：这些数字能不能被长期验证。&lt;br/&gt;- &lt;strong&gt;本期 9/10 读到原文&lt;/strong&gt;；Reuters 一篇只拿到标题层信息，已在条目中标注。&lt;/p&gt;
@@ -1921,7 +1921,7 @@
 </item>
 <item>
 <title>HN午报｜第2325期｜2026年11月19日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-19-hn2325</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-19-hn2325</link>
 <guid isPermaLink="false">hn-2325</guid>
 <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;NGINX 安全更新值得优先排查。&lt;/strong&gt; 新披露的两处远程执行漏洞都要求启用 HTTP/2，但其中一处连静态文件服务也可能受影响；不能只检查后端应用。&lt;br/&gt;- &lt;strong&gt;模型竞争转向任务成本。&lt;/strong&gt; Gemini Neon 强调速度与长流程执行，微软 MAI 强调日常编码性价比；厂商跑分不等于自己项目的收益。&lt;br/&gt;- &lt;strong&gt;“问得更多”不等于审计更好。&lt;/strong&gt; KPMG 试验显示 Agent 的辅助潜力，但缺乏完整量化对照，也没有替代正式审计签字。&lt;/p&gt;
@@ -1953,7 +1953,7 @@
 </item>
 <item>
 <title>HN午报｜第2324期｜2026年11月18日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-18-hn2324</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-18-hn2324</link>
 <guid isPermaLink="false">hn-2324</guid>
 <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Java 安全优先看适用条件。&lt;/strong&gt; Java4Shell 涉及特定 x86-64 硬件上的 Base64 优化路径；研究者建议更新运行时，不能理解成所有 Java 都可被同一个载荷攻破。&lt;br/&gt;- &lt;strong&gt;Agent 选型要测“模型＋执行框架”。&lt;/strong&gt; 第 8 条比较 22 种配置，成本高不保证通过率高；榜单只覆盖单一供应商上的五个开放模型。&lt;br/&gt;- &lt;strong&gt;不要把连续故障串成已证实的攻击。&lt;/strong&gt; NSA 报道引用官方补丁维护解释；苹果开发者状态页在本次读取时已显示正常。&lt;/p&gt;
@@ -1985,7 +1985,7 @@
 </item>
 <item>
 <title>HN午报｜第2323期｜2026年11月17日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-17-hn2323</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-17-hn2323</link>
 <guid isPermaLink="false">hn-2323</guid>
 <pubDate>Tue, 17 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;值得收藏：CMU 免费开放整学期课程。&lt;/strong&gt; ML Systems 已列入首发，AI Agents 定于 11 月 19 日上线；目前主要是课堂录像，配套课件尚待推出。&lt;br/&gt;- &lt;strong&gt;Windows 开发者隐私：分清“记录使用过什么”与“上传代码”。&lt;/strong&gt; 研究者观察到工具使用位图进入可选诊断上传队列，没有在该报告中发现提示词或源码。&lt;br/&gt;- &lt;strong&gt;AI 编程的工程问题：局部正确不等于全局一致。&lt;/strong&gt; 第 8 条提出架构失去一致性的风险，但“软件整体正在恶化”的结论在评论中争议很大。&lt;/p&gt;
@@ -2017,7 +2017,7 @@
 </item>
 <item>
 <title>HN午报｜第2321期｜2026年11月15日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-15-hn2321</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-15-hn2321</link>
 <guid isPermaLink="false">hn-2321</guid>
 <pubDate>Sun, 15 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI应用能运行，不等于权限安全&lt;/strong&gt;：Lovable应用调查发现护照资料、私信等未经登录即可访问；但研究中的“30%”不是全平台泄露率，不能扩大解读。&lt;br/&gt;- &lt;strong&gt;隐私不只是设备主人的选择&lt;/strong&gt;：EFF追问全天候转录设备如何取得旁观者同意。即使厂商无法读取数据，也不等于谈话对象接受被记录。&lt;br/&gt;- &lt;strong&gt;两篇英伟达报道不是两份独立证据&lt;/strong&gt;：第1、8条围绕同一融资争议；已读报道仍是转述，不能把“制造需求、维持高价”的指控写成定论。&lt;/p&gt;
@@ -2049,7 +2049,7 @@
 </item>
 <item>
 <title>HN午报｜第2320期｜2026年11月14日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-14-hn2320</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-14-hn2320</link>
 <guid isPermaLink="false">hn-2320</guid>
 <pubDate>Sat, 14 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;故障恢复不等于重启成功&lt;/strong&gt;：微软披露部分服务器重新接流量后再次失去响应；FAA停飞解除后，飞机与机组错位仍拖累恢复。恢复方案必须接受真实负载检验。&lt;br/&gt;- &lt;strong&gt;AI读哥德尔笔记：先分清整理与发现&lt;/strong&gt;：Claude处理的是专家转写稿，研究者称重建结果经过Coq检查；哪些思想属于原稿、哪些来自补全，仍需独立审查。&lt;br/&gt;- &lt;strong&gt;离线能力重新受到关注&lt;/strong&gt;：LibreOffice的调侃与IceWM的实用讨论提醒我们，少依赖外部服务也是产品价值，但不自动解决兼容性和界面问题。&lt;/p&gt;
@@ -2081,7 +2081,7 @@
 </item>
 <item>
 <title>HN午报｜第2319期｜2026年11月13日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-13-hn2319</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-13-hn2319</link>
 <guid isPermaLink="false">hn-2319</guid>
 <pubDate>Fri, 13 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Gemini转向分工执行&lt;/strong&gt;：Hydrogen主打快速代理工作，Antigravity按任务切换模型；值得测试的是端到端成功率与成本，不只是榜单分数。&lt;br/&gt;- &lt;strong&gt;Rust升级兼顾能力与供应链&lt;/strong&gt;：never type、自定义分配器及依赖冷却期落地；旧edition的类型回退变化值得提前跑兼容测试。&lt;br/&gt;- &lt;strong&gt;微软故障先分清范围&lt;/strong&gt;：官方状态页仍显示M365服务降级；不能把用户的“Azure也挂了？”直接当成整个云平台故障。&lt;/p&gt;
@@ -2113,7 +2113,7 @@
 </item>
 <item>
 <title>HN午报｜第2318期｜2026年11月12日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-12-hn2318</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-12-hn2318</link>
 <guid isPermaLink="false">hn-2318</guid>
 <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI“发现”要先查重&lt;/strong&gt;：玛雅遗址案例已更正为重新发现，代理漏查了已有论文；生成漂亮报告不等于完成文献核验。&lt;br/&gt;- &lt;strong&gt;开发测试的两个新接口&lt;/strong&gt;：AWS推出本地API模拟器，Google推出多模态决策API；前者要看行为保真度，后者要验证概率校准与回退策略。&lt;br/&gt;- &lt;strong&gt;安全措施也会互相冲突&lt;/strong&gt;：机房烟感关闭制冷，反而逼近喷水温度；硬件密钥减少私钥外泄风险，却需要另设恢复与无人值守方案。&lt;/p&gt;
@@ -2147,7 +2147,7 @@
 </item>
 <item>
 <title>HN午报｜第2317期｜2026年11月11日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-11-hn2317</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-11-hn2317</link>
 <guid isPermaLink="false">hn-2317</guid>
 <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;本期重点&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI降本靠任务匹配&lt;/strong&gt;：Amazon把固定类别工单分流交给小型决策模型，报告成本下降98%；真实流量双跑和快速回滚值得借鉴。&lt;br/&gt;- &lt;strong&gt;证明通过不等于需求正确&lt;/strong&gt;：AlphaProof Code验证Signal核心密码代码；另一篇工程随笔提醒，测试覆盖与人类理解仍可能成为短板。&lt;br/&gt;- &lt;strong&gt;自主可控也包括退出路径&lt;/strong&gt;：智能家居的离线能力、Val Town停服迁移、DisplayLink驱动专利争议，都指向对供应商依赖的管理。&lt;/p&gt;
@@ -2181,7 +2181,7 @@
 </item>
 <item>
 <title>HN午报｜第2315期｜2026年11月9日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-09-hn2315</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-09-hn2315</link>
 <guid isPermaLink="false">hn-2315</guid>
 <pubDate>Mon, 09 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;本期于北京时间11:42发布；刊期、顺序及十条链接已与GitHub核对。&lt;/p&gt;
@@ -2213,7 +2213,7 @@
 </item>
 <item>
 <title>HN午报｜第2313期｜2026年11月7日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-07-hn2313</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-07-hn2313</link>
 <guid isPermaLink="false">hn-2313</guid>
 <pubDate>Sat, 07 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;重点速览&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;便宜模型何时该求助，比单独准确率更重要&lt;/strong&gt;：Hightouch用置信度分流接近Opus表现，但“四倍省钱”只适用于较容易的数据集，不能外推到通用Agent。&lt;br/&gt;- &lt;strong&gt;成熟应用的底层能力正在变成公共组件&lt;/strong&gt;：BUI提取Blender界面能力，libghostty稳定终端模拟ABI；真正的选型差异还在许可证、无障碍和跨平台支持。&lt;br/&gt;- &lt;strong&gt;隐私系统不等于能通过银行认证&lt;/strong&gt;：ASN用户报告GrapheneOS支付受阻，争议焦点是Google认证、硬件证明与银行风控的边界。&lt;/p&gt;
@@ -2243,7 +2243,7 @@
 </item>
 <item>
 <title>HN午报｜第2312期｜2026年11月6日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-06-hn2312</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-06-hn2312</link>
 <guid isPermaLink="false">hn-2312</guid>
 <pubDate>Fri, 06 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;重点速览&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;两条榜单指向同一个SSH漏洞&lt;/strong&gt;：musl的错误返回值与OpenSSH认证逻辑碰撞，使特定Alpine配置可被绕过密码；官方强调升级后必须重启sshd。&lt;br/&gt;- &lt;strong&gt;Agent隐私风险来自“自作主张地提供资料”&lt;/strong&gt;：Claude Code把上下文中的邮箱写进网络请求，修复不能只依靠模型听话或单层命令检查。&lt;br/&gt;- &lt;strong&gt;桌面应用开始重新计算Web技术的成本&lt;/strong&gt;：Discord计划迁往Rust，但目前的内存截图不等于全面上线后的性能结论。&lt;/p&gt;
@@ -2273,7 +2273,7 @@
 </item>
 <item>
 <title>HN午报｜第2311期｜2026年11月5日</title>
-<link>https://loveely7.github.io/fable-feed/hn.html#2026-11-05-hn2311</link>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2026-11-05-hn2311</link>
 <guid isPermaLink="false">hn-2311</guid>
 <pubDate>Thu, 05 Nov 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;&lt;strong&gt;重点速览&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;AI安全问题延伸到整条工程链路&lt;/strong&gt;：PHP旧漏洞被武器化、招聘骗局借内部AI工具横向移动；发现漏洞变快，不代表修补和权限治理同步跟上。&lt;br/&gt;- &lt;strong&gt;开放权重不等于轻松本地部署&lt;/strong&gt;：Kimi K3.1 Pro发布，规模达2.8T；另一边，RTX Spark笔记本的Linux电源管理缺口，让硬件潜力难以兑现。&lt;br/&gt;- &lt;strong&gt;AI基建的约束不只有芯片&lt;/strong&gt;：AMD营收指引受数据中心拉动，而美国多地公投对数据中心建设加设限制，社区利益正成为扩张条件。&lt;/p&gt;
