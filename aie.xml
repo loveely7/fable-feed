@@ -6,7 +6,19 @@
 <description>AI Engineer 演讲每日视频摘要</description>
 <language>zh-CN</language>
 <atom:link href="https://loveely7.github.io/hermes-feeds/aie.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 12:30:03 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:32:03 +0800</lastBuildDate>
+<item>
+<title>AIE视频日报｜2026-12-25</title>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-25-aie</link>
+<guid isPermaLink="false">aie-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 12:30:00 +0800</pubDate>
+<description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
+&lt;p&gt;- RSS 抓取正常：&lt;code&gt;https://aietalks.com/rss.xml&lt;/code&gt; 返回 200，共 50 条，最新一条仍是 12-17 的《Build a Personal Agent with Exa Search》（12-22 已报）。&lt;br/&gt;- 我已将本次 50 条链接与此前全部投递记录逐条比对，确认没有未覆盖的新条目，本期新增 0 条。&lt;br/&gt;- 这是连续第 2 天没有新增内容（12-23 补录的 Gitar 演示之后），符合年末更新放缓的节奏。明天 12:30 继续检查。&lt;/p&gt;
+&lt;p&gt;摘要来源说明：AIE Talks 的内容来自字幕生成并经人工阅读的摘要，并非逐字稿。&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p>今日无新视频摘要。</p>
+<p>- RSS 抓取正常：<code>https://aietalks.com/rss.xml</code> 返回 200，共 50 条，最新一条仍是 12-17 的《Build a Personal Agent with Exa Search》（12-22 已报）。<br/>- 我已将本次 50 条链接与此前全部投递记录逐条比对，确认没有未覆盖的新条目，本期新增 0 条。<br/>- 这是连续第 2 天没有新增内容（12-23 补录的 Gitar 演示之后），符合年末更新放缓的节奏。明天 12:30 继续检查。</p>
+<p>摘要来源说明：AIE Talks 的内容来自字幕生成并经人工阅读的摘要，并非逐字稿。</p>]]></content:encoded>
+</item>
 <item>
 <title>AIE视频日报｜2026-12-24</title>
 <link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-24-aie</link>
@@ -1846,14 +1858,6 @@
 <p><strong>章节：</strong> <code>10:18</code> Agent 成本构成；<code>12:52</code> 缓存影响；<code>13:38</code> 推理强度与轨迹；<code>17:02</code> 任务能力上限。<br/><a href="https://aietalks.com/talks/without-caching-your-ai-agent-costs-10x-more">AIE Talks</a>｜<a href="https://www.youtube.com/watch?v=prGP0huECPo">YouTube</a></p>
 <hr/>
 <p><strong>本期覆盖 10 条此前未覆盖的视频，均已读取完整 Markdown 摘要页。</strong>内容来自 AIE Talks 基于视频字幕生成、经人工阅读的摘要、章节与引语，<strong>并非原始逐字稿</strong>；性能与业务成效数字均按演讲者报告转述，未作独立复现。</p>]]></content:encoded>
-</item>
-<item>
-<title>AIE视频日报｜2026-11-05</title>
-<link>https://loveely7.github.io/hermes-feeds/aie.html#2026-11-05-aie</link>
-<guid isPermaLink="false">aie-2026-11-05</guid>
-<pubDate>Thu, 05 Nov 2026 12:30:00 +0800</pubDate>
-<description>&lt;p&gt;今日无新视频摘要。RSS 最新发布日期仍为 11 月 3 日；已核对历史日报，本次条目均已覆盖，不重复推送。&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p>今日无新视频摘要。RSS 最新发布日期仍为 11 月 3 日；已核对历史日报，本次条目均已覆盖，不重复推送。</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
